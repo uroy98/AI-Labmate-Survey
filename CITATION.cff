@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this coding sheet, please cite the paper below."
+title: "Coded Corpus - AI Labmate Survey"
+type: dataset
+authors:
+  - family-names: Roy
+    given-names: U.
+  - family-names: Salvi
+    given-names: N.
+  - family-names: Calyam
+    given-names: P.
+preferred-citation:
+  type: conference-paper
+  title: "AI as a Labmate: A Survey of Co-Scientist Systems for Closed-Loop Experimental Science"
+  authors:
+    - family-names: Roy
+      given-names: U.
+    - family-names: Salvi
+      given-names: N.
+    - family-names: Calyam
+      given-names: P.
+  collection-title: "Proceedings of the IEEE International Conference on e-Science (eScience)"
+  conference:
+    name: "IEEE International Conference on e-Science (eScience)"
+  publisher:
+    name: IEEE
+  year: 2026
+  doi: "10.1109/eScience70237.2026.00082"
+  url: "https://doi.org/10.1109/eScience70237.2026.00082"
