@@ -1,6 +1,6 @@
 # Coded Corpus - AI Labmate Survey
 
-[![DOI](https://img.shields.io/badge/DOI-10.1109%2FeScience70237.2026.00082-blue)](https://doi.org/10.1109/eScience70237.2026.00082)
+[![DOI]([https://img.shields.io/badge/DOI-10.1109%2FeScience70237.2026.00082-blue](https://img.shields.io/static/v1?label=DOI&message=10.1109/eScience70237.2026.00082&color=blue))](https://doi.org/10.1109/eScience70237.2026.00082)
 
 Companion artifact to *AI as a Labmate: A Survey of Co-Scientist Systems for
 Closed-Loop Experimental Science* (eScience'26).
